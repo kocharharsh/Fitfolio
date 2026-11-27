@@ -1,0 +1,148 @@
+# Source of truth for item categories across ML, backend and frontend.
+# Category keys are used by the classifier, database and filter checkboxes.
+# Slots allowed: top, bottom, outerwear, full_body, shoes, accessory.
+
+categories:
+  t_shirt:
+    label: "T-shirt"
+    slot: "top"
+    article_types:
+      - "Tshirts"
+
+  shirt:
+    label: "Shirt"
+    slot: "top"
+    article_types:
+      - "Shirts"
+
+  top:
+    label: "Top"
+    slot: "top"
+    article_types:
+      - "Tops"
+
+  kurta:
+    label: "Kurta"
+    slot: "top"
+    article_types:
+      - "Kurtas"
+      - "Kurtis"
+
+  sweatshirt:
+    label: "Sweatshirt"
+    slot: "top"
+    article_types:
+      - "Sweatshirts"
+
+  sweater:
+    label: "Sweater"
+    slot: "top"
+    article_types:
+      - "Sweaters"
+
+  jacket:
+    label: "Jacket"
+    slot: "outerwear"
+    article_types:
+      - "Jackets"
+      - "Blazers"
+
+  jeans:
+    label: "Jeans"
+    slot: "bottom"
+    article_types:
+      - "Jeans"
+
+  trousers:
+    label: "Trousers"
+    slot: "bottom"
+    article_types:
+      - "Trousers"
+
+  track_pants:
+    label: "Track pants"
+    slot: "bottom"
+    article_types:
+      - "Track Pants"
+
+  shorts:
+    label: "Shorts"
+    slot: "bottom"
+    article_types:
+      - "Shorts"
+
+  skirt:
+    label: "Skirt"
+    slot: "bottom"
+    article_types:
+      - "Skirts"
+
+  dress:
+    label: "Dress"
+    slot: "full_body"
+    article_types:
+      - "Dresses"
+
+  casual_shoes:
+    label: "Casual shoes"
+    slot: "shoes"
+    article_types:
+      - "Casual Shoes"
+
+  sports_shoes:
+    label: "Sports shoes"
+    slot: "shoes"
+    article_types:
+      - "Sports Shoes"
+
+  formal_shoes:
+    label: "Formal shoes"
+    slot: "shoes"
+    article_types:
+      - "Formal Shoes"
+
+  sandals:
+    label: "Sandals"
+    slot: "shoes"
+    article_types:
+      - "Sandals"
+      - "Flip Flops"
+
+  heels:
+    label: "Heels"
+    slot: "shoes"
+    article_types:
+      - "Heels"
+
+  flats:
+    label: "Flats"
+    slot: "shoes"
+    article_types:
+      - "Flats"
+
+  belt:
+    label: "Belt"
+    slot: "accessory"
+    article_types:
+      - "Belts"
+
+  bag:
+    label: "Bag"
+    slot: "accessory"
+    article_types:
+      - "Handbags"
+      - "Backpacks"
+      - "Clutches"
+
+  cap_hat:
+    label: "Cap / Hat"
+    slot: "accessory"
+    article_types:
+      - "Caps"
+      - "Hat"
+
+  sunglasses:
+    label: "Sunglasses"
+    slot: "accessory"
+    article_types:
+      - "Sunglasses"

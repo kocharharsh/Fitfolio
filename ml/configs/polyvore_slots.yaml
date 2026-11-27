@@ -1,0 +1,161 @@
+slots_allowed:
+- top
+- bottom
+- outerwear
+- full_body
+- shoes
+- accessory
+semantic_categories:
+  tops: top
+  bottoms: bottom
+  outerwear: outerwear
+  all-body: full_body
+  shoes: shoes
+  bags: accessory
+  jewellery: accessory
+  sunglasses: accessory
+  accessories: accessory
+  hats: accessory
+  scarves: accessory
+categories:
+  activity wristband: accessory
+  backpack: accessory
+  bag: accessory
+  baseball cap: accessory
+  basket bag: accessory
+  beanie: accessory
+  belt: accessory
+  blazer: outerwear
+  blouse: top
+  bodie: top
+  booties: shoes
+  boots: shoes
+  bowtie: accessory
+  bracelet: accessory
+  brooch: accessory
+  cardigan: outerwear
+  closed shoes: shoes
+  clutch: accessory
+  coat: outerwear
+  coverup: outerwear
+  cufflings: accessory
+  dress: full_body
+  earrings: accessory
+  flat boots: shoes
+  flat sandals: shoes
+  flats: shoes
+  flip-flops: shoes
+  gloves: accessory
+  gown: full_body
+  handbag: accessory
+  hat: accessory
+  headband: accessory
+  heeled boots: shoes
+  heels: shoes
+  hoodie: top
+  hosiery: accessory
+  jacket: outerwear
+  jacket/coat: outerwear
+  jeans: bottom
+  jumpsuit: full_body
+  key chain: accessory
+  kimono: top
+  laptop bag: accessory
+  lingerie bottom: bottom
+  lingerie top: top
+  long skirt: bottom
+  long-sleeve shirt: top
+  male T-shirt: top
+  male accessories: accessory
+  male baseball caps: accessory
+  male belt: accessory
+  male boxers: bottom
+  male flip-flops: shoes
+  male formal jacket: outerwear
+  male formal shoes: shoes
+  male gloves: accessory
+  male jacket: outerwear
+  male jeans: bottom
+  male knee-length shorts: bottom
+  male loafers: shoes
+  male pants: bottom
+  male polos: top
+  male scarves: accessory
+  male shirt: top
+  male shoes: shoes
+  male slippers: shoes
+  male sneakers: shoes
+  male socks: accessory
+  male sports shirt: top
+  male sports shirt/track suit: top
+  male sports shorts: bottom
+  male suit: full_body
+  male suit jacket: outerwear
+  male suit pants: bottom
+  male sunglasses: accessory
+  male suspenders: accessory
+  male sweater: top
+  male sweatpants: bottom
+  male swim shorts: bottom
+  male track jacket: top
+  male track pants: bottom
+  male vest: outerwear
+  male watch: accessory
+  messenger bag: accessory
+  money clip: accessory
+  necklace: accessory
+  one-piece swimsuit: full_body
+  over-the-knee boots: shoes
+  pant: bottom
+  pants: bottom
+  parka: outerwear
+  pendant: accessory
+  platform shoes: shoes
+  pouch: accessory
+  pump: shoes
+  purse: accessory
+  pyjama pants: bottom
+  pyjama/slip/chemise: full_body
+  ring: accessory
+  romper: full_body
+  sandals: shoes
+  satchel: accessory
+  scarf: accessory
+  set/suit: full_body
+  shirt: top
+  shorts: bottom
+  skirt: bottom
+  sleeveless top: top
+  slippers: shoes
+  smartphone cases/tech items: accessory
+  sneakers: shoes
+  socks: accessory
+  sports bra: top
+  sports long-sleeve shirt: top
+  stockings: accessory
+  straw hat: accessory
+  sunglasses: accessory
+  suspenders: accessory
+  sweater: top
+  sweathirt: top
+  sweatpants: bottom
+  swimsuit: full_body
+  swimsuit bottom: bottom
+  swimsuit top: top
+  tank: top
+  tank top: top
+  tennis skirt: bottom
+  tie: accessory
+  top: top
+  tote: accessory
+  track jacket: top
+  travel bag: accessory
+  trench coat: outerwear
+  tshirt: top
+  tunic: top
+  turtleneck sweater: top
+  umbrella: accessory
+  vest: top
+  wallet: accessory
+  watch: accessory
+  winter hat: accessory

@@ -1,0 +1,1535 @@
+{
+  "7cfd2b92161369679ccb27b0f0742d15": {
+    "name": "Navy Blue Tailored Wool Blazer",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_001.jpg",
+    "gender": "Men"
+  },
+  "cde64c0707de5977b04276f89e618a72": {
+    "name": "Olive Green Cotton Chino Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_002.jpg",
+    "gender": "Men"
+  },
+  "8bf05ffdd03ed5495bf5ffa1c5737e7b": {
+    "name": "Crisp White Oxford Button-Down Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_003.jpg",
+    "gender": "Men"
+  },
+  "11f4fe92d59d0de209cd71d8c07edac5": {
+    "name": "Charcoal Grey Merino Wool Crewneck Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_004.jpg",
+    "gender": "Men"
+  },
+  "f50e6429ef985895f86ba65bb64e4cc4": {
+    "name": "Indigo Raw Denim Straight-Leg Jeans",
+    "category": "jeans",
+    "slot": "bottom",
+    "filename": "item_005.jpg",
+    "gender": "Men"
+  },
+  "c705d6f1e9fbb7019523461cb961bc42": {
+    "name": "Burgundy Piqué Polo Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_006.jpg",
+    "gender": "Men"
+  },
+  "a17116e585c93377f171a53509cf31ca": {
+    "name": "Camel Cashmere Overcoat",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_007.jpg",
+    "gender": "Men"
+  },
+  "7a6749e39fec9b2f68bf9f60b9e7ffb7": {
+    "name": "Sky Blue Linen Mandarin-Collar Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_008.jpg",
+    "gender": "Men"
+  },
+  "400f98db9255b369ceabffdfef165875": {
+    "name": "Black Leather Biker Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_009.jpg",
+    "gender": "Men"
+  },
+  "2b127dec8d3315c26af71b46504c8ab2": {
+    "name": "Forest Green Quilted Field Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_010.jpg",
+    "gender": "Men"
+  },
+  "80a3e0c53c176c0de484ecdcba02a096": {
+    "name": "Heather Grey French Terry Hoodie",
+    "category": "sweatshirt",
+    "slot": "top",
+    "filename": "item_011.jpg",
+    "gender": "Men"
+  },
+  "86fb8c302a96916450b1deb27e735f58": {
+    "name": "Mustard Yellow Corduroy Overshirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_012.jpg",
+    "gender": "Men"
+  },
+  "1b5548df56bd042940e02ee3dcbcf929": {
+    "name": "Teal Athletic Performance Joggers",
+    "category": "track_pants",
+    "slot": "bottom",
+    "filename": "item_013.jpg",
+    "gender": "Men"
+  },
+  "40a96b32c07f18b227423a22e2e48dc2": {
+    "name": "Sand Beige Pleated Dress Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_014.jpg",
+    "gender": "Men"
+  },
+  "b35ed23b8c29abab84aa01256df8017e": {
+    "name": "Maroon Silk Kurta",
+    "category": "kurta",
+    "slot": "top",
+    "filename": "item_015.jpg",
+    "gender": "Men"
+  },
+  "4bb9b88dac502c79ae7162b0973488cf": {
+    "name": "Slate Blue Chambray Work Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_016.jpg",
+    "gender": "Men"
+  },
+  "122a42119b12ef7ccd5988fef5928a47": {
+    "name": "Rust Orange Cable-Knit Turtleneck",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_017.jpg",
+    "gender": "Men"
+  },
+  "3df8dafb5ae82182f3956ee05c5400b6": {
+    "name": "Jet Black Tuxedo Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_018.jpg",
+    "gender": "Men"
+  },
+  "9ad82f096dbd76fcc9b13944a3bee162": {
+    "name": "Khaki Ripstop Cargo Shorts",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_019.jpg",
+    "gender": "Men"
+  },
+  "b06491bc9dc811577a9d944b01461640": {
+    "name": "Oatmeal Waffle-Knit Henley",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_020.jpg",
+    "gender": "Men"
+  },
+  "5f2eb2cabb83884ca8b11aa2682cff5d": {
+    "name": "Deep Purple Velvet Dinner Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_021.jpg",
+    "gender": "Men"
+  },
+  "107a5fa47a417b3f8041eb670ff0bf0d": {
+    "name": "Sage Green Nylon Bomber Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_022.jpg",
+    "gender": "Men"
+  },
+  "f73c623a66e0346918685e3ae35a4d36": {
+    "name": "Light Grey Herringbone Tweed Vest",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_023.jpg",
+    "gender": "Men"
+  },
+  "1dab68f05e42e61634cde56f56fe5fc9": {
+    "name": "Terracotta Supima Cotton Crewneck T-Shirt",
+    "category": "t_shirt",
+    "slot": "top",
+    "filename": "item_024.jpg",
+    "gender": "Men"
+  },
+  "0a8f7ee65ce545886c84866c11f542d7": {
+    "name": "Midnight Blue Seersucker Suit Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_025.jpg",
+    "gender": "Men"
+  },
+  "8bf856d0d6ffe18fa7cbb5262a598298": {
+    "name": "Off-White Linen Drawstring Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_026.jpg",
+    "gender": "Men"
+  },
+  "83d6f7e7f67b1c37cd29b5ac09ec5bfa": {
+    "name": "Cobalt Blue Down Puffer Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_027.jpg",
+    "gender": "Men"
+  },
+  "87fb05cfc819a8636e817aa3b168602d": {
+    "name": "Espresso Brown Suede Trucker Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_028.jpg",
+    "gender": "Men"
+  },
+  "9dd89507b6705e75d4396f48419d6eb9": {
+    "name": "Mint Green Striped Poplin Dress Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_029.jpg",
+    "gender": "Men"
+  },
+  "8704599849116f7a4bea74e29929a6ce": {
+    "name": "Ash Grey Fleece Zip-Up Track Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_030.jpg",
+    "gender": "Men"
+  },
+  "e706ee498b6f40c64a1ff6adc8db2567": {
+    "name": "Tan Leather Chelsea Boots",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_031.jpg",
+    "gender": "Men"
+  },
+  "40c24786a83c09bf5e97d790976ffd5d": {
+    "name": "White Minimalist Low-Top Leather Sneakers",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_032.jpg",
+    "gender": "Men"
+  },
+  "cc55eb7257d54c7d02fb6a137b26dfcc": {
+    "name": "Espresso Brown Suede Penny Loafers",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_033.jpg",
+    "gender": "Men"
+  },
+  "0087c0a72a5e20f7bde22cff2288bbc0": {
+    "name": "Oxblood Leather Brogue Oxfords",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_034.jpg",
+    "gender": "Men"
+  },
+  "41f5b82d81203435816d0040ab1e29be": {
+    "name": "Navy Canvas Espadrilles",
+    "category": "sandals",
+    "slot": "shoes",
+    "filename": "item_035.jpg",
+    "gender": "Men"
+  },
+  "8943be76bdb167985e262cb989fc2bfe": {
+    "name": "Black Patent Leather Derby Shoes",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_036.jpg",
+    "gender": "Men"
+  },
+  "1ac3a90e498cbe030d79b3327751e084": {
+    "name": "Olive & Grey Mesh Trail Running Shoes",
+    "category": "sports_shoes",
+    "slot": "shoes",
+    "filename": "item_037.jpg",
+    "gender": "Men"
+  },
+  "afde8da5d70ef657eff0eb1159450d61": {
+    "name": "Cognac Leather Double Monk-Strap Shoes",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_038.jpg",
+    "gender": "Men"
+  },
+  "6d579fd28154009a5acbb652e3829d42": {
+    "name": "Sand Suede Desert Chukka Boots",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_039.jpg",
+    "gender": "Men"
+  },
+  "421aaf4aba1a6a40331005f0c08aec36": {
+    "name": "Dark Brown Woven Leather Fisherman Sandals",
+    "category": "sandals",
+    "slot": "shoes",
+    "filename": "item_040.jpg",
+    "gender": "Men"
+  },
+  "0292249c8c43a53c82999d4b8c384328": {
+    "name": "Cognac Full-Grain Leather Messenger Bag",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_041.jpg",
+    "gender": "Men"
+  },
+  "daacf80940849cb08599c6afbd0be436": {
+    "name": "Silver Stainless Steel Chronograph Watch",
+    "category": "t_shirt",
+    "slot": "top",
+    "filename": "item_042.jpg",
+    "gender": "Men"
+  },
+  "586fb7edf7208ec514ac6b0a49ac6b20": {
+    "name": "Dark Brown Braided Leather Belt",
+    "category": "belt",
+    "slot": "accessory",
+    "filename": "item_043.jpg",
+    "gender": "Men"
+  },
+  "fd74e96c97024c4ce2806b6917089f0a": {
+    "name": "Burgundy & Navy Striped Silk Necktie",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_044.jpg",
+    "gender": "Men"
+  },
+  "04430d311db448850a8c764e156d486c": {
+    "name": "Tortoiseshell Acetate Wayfarer Sunglasses",
+    "category": "sunglasses",
+    "slot": "accessory",
+    "filename": "item_045.jpg",
+    "gender": "Men"
+  },
+  "cdca3ca88467e12a261b9c95df16723f": {
+    "name": "Charcoal Ribbed Cashmere Beanie",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_046.jpg",
+    "gender": "Men"
+  },
+  "51fbb23be87091f442b2b6e2c2144ef6": {
+    "name": "Forest Green Wool Plaid Scarf",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_047.jpg",
+    "gender": "Men"
+  },
+  "af42de702f6397cb5f30e6d127dd4399": {
+    "name": "Black Pebble-Leather Bifold Wallet",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_048.jpg",
+    "gender": "Men"
+  },
+  "ad75ce6796af554c5b150f9ee491b4a7": {
+    "name": "Brushed Gold Tie Bar & Cufflink Set",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_049.jpg",
+    "gender": "Men"
+  },
+  "0094d21f3259be295c6796276bbcd09b": {
+    "name": "Khaki Cotton Twill Baseball Cap",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_050.jpg",
+    "gender": "Men"
+  },
+  "2b525235800dc8d8e2e0b46a6bdc4e5b": {
+    "name": "Emerald Green Silk Wrap Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_001.jpg",
+    "gender": "Women"
+  },
+  "f86f939168f500d955f35298dc13f6ac": {
+    "name": "Blush Pink Cashmere Turtleneck Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_002.jpg",
+    "gender": "Women"
+  },
+  "9ff6019639250d05d76d43ac31b98f0b": {
+    "name": "Ivory Satin Button-Up Blouse",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_003.jpg",
+    "gender": "Women"
+  },
+  "2ec471e3e6c034cb18605abbf5c09a6e": {
+    "name": "Terracotta Wide-Leg Linen Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_004.jpg",
+    "gender": "Women"
+  },
+  "1558890af40bd10cb5d8daadd9080114": {
+    "name": "Stone Beige Classic Trench Coat",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_005.jpg",
+    "gender": "Women"
+  },
+  "fc4caa3e9944f392254c6440ecfeffb9": {
+    "name": "Crimson Red Pleated Midi Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_006.jpg",
+    "gender": "Women"
+  },
+  "c8495dd0cd96c4d3039de3d1ed74ad32": {
+    "name": "Lavender Ribbed Knit Cardigan",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_007.jpg",
+    "gender": "Women"
+  },
+  "704b26e549acc9fe414f3856ccbdf1ca": {
+    "name": "Midnight Black Tailored Jumpsuit",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_008.jpg",
+    "gender": "Women"
+  },
+  "53dbc0accfc1614f32c375b37c50af1c": {
+    "name": "Light-Wash High-Rise Mom Jeans",
+    "category": "jeans",
+    "slot": "bottom",
+    "filename": "item_009.jpg",
+    "gender": "Women"
+  },
+  "42376795053540b9273187f780326bd2": {
+    "name": "Cobalt Blue Structured Blazer",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_010.jpg",
+    "gender": "Women"
+  },
+  "cb1b8220bd043d93b5ca54f949d39874": {
+    "name": "Sage Green Ribbed Bodysuit",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_011.jpg",
+    "gender": "Women"
+  },
+  "390c96a5f8a2acd09b854c793347d7c6": {
+    "name": "Saffron Yellow Floral Maxi Sundress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_012.jpg",
+    "gender": "Women"
+  },
+  "adb1c698ef0aaa818d4f382a1ec01ed8": {
+    "name": "Plum Velvet Evening Gown",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_013.jpg",
+    "gender": "Women"
+  },
+  "1e95acf498073ef1a31ab9cb8453093a": {
+    "name": "Off-White Cropped Denim Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_014.jpg",
+    "gender": "Women"
+  },
+  "01b52ffd75366be77e9ec5a978d2a12e": {
+    "name": "Mint Green Embroidered Anarkali Suit",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_015.jpg",
+    "gender": "Women"
+  },
+  "023dcee658acb1a686dc58f9afa455a3": {
+    "name": "Coral Linen Square-Neck Camisole",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_016.jpg",
+    "gender": "Women"
+  },
+  "1780e4ba82e0cbc0c55de0512906e97d": {
+    "name": "Charcoal Grey Wool Tailored Culottes",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_017.jpg",
+    "gender": "Women"
+  },
+  "019502a2af18dbc31fec3d34db46aa62": {
+    "name": "Champagne Silk Slip Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_018.jpg",
+    "gender": "Women"
+  },
+  "9c980811d18b8c825944f8466fe5b658": {
+    "name": "Camel Double-Faced Wool Wrap Coat",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_019.jpg",
+    "gender": "Women"
+  },
+  "769dffef702d50e62e1db409a837477a": {
+    "name": "Sky Blue Poplin Puff-Sleeve Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_020.jpg",
+    "gender": "Women"
+  },
+  "33c50155feccf6f70dd384120bd046ad": {
+    "name": "Burgundy Ponte Knit Pencil Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_021.jpg",
+    "gender": "Women"
+  },
+  "5da8aeb77720a33d1adccdadc4dbf3ad": {
+    "name": "Butter Yellow Crochet Halter Top",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_022.jpg",
+    "gender": "Women"
+  },
+  "93fa3a62acaffd6984630130619c607a": {
+    "name": "Teal Satin Cowl-Neck Slip Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_023.jpg",
+    "gender": "Women"
+  },
+  "4ef64a35afe43c128f9dd4964eef4ecd": {
+    "name": "Heather Grey Oversized Sweatshirt",
+    "category": "sweatshirt",
+    "slot": "top",
+    "filename": "item_024.jpg",
+    "gender": "Women"
+  },
+  "e8db7d692bb4fccbf9d85ad68338f465": {
+    "name": "Dusty Rose Chiffon Ruffle Blouse",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_025.jpg",
+    "gender": "Women"
+  },
+  "23e90919c85541c25aa6e33add31e875": {
+    "name": "Navy Blue Breton-Striped Boatneck Top",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_026.jpg",
+    "gender": "Women"
+  },
+  "b49cecd2a684ca6e87cc857355391ef2": {
+    "name": "Olive Green Utility Boiler Suit",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_027.jpg",
+    "gender": "Women"
+  },
+  "23c118a470e6f821d523bd5af867456e": {
+    "name": "Magenta Banarasi Silk Saree",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_028.jpg",
+    "gender": "Women"
+  },
+  "6436fd70e5b217cac5c3a45ecb891014": {
+    "name": "Espresso Brown Faux-Leather Midi Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_029.jpg",
+    "gender": "Women"
+  },
+  "4e766cde179d190b40bd8b1650509e93": {
+    "name": "Periwinkle Merino Wool Sweater Vest",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_030.jpg",
+    "gender": "Women"
+  },
+  "d4a083eb7dcaa520b76385ee61bc59d8": {
+    "name": "Black Patent Leather Stiletto Heels",
+    "category": "heels",
+    "slot": "shoes",
+    "filename": "item_031.jpg",
+    "gender": "Women"
+  },
+  "f99928f3b84843c3e1a22ed778d78654": {
+    "name": "Nude Block-Heel Ankle Strappy Sandals",
+    "category": "heels",
+    "slot": "shoes",
+    "filename": "item_032.jpg",
+    "gender": "Women"
+  },
+  "3f95a87735169b52e04e1d424dc77a2f": {
+    "name": "Taupe Suede Knee-High Riding Boots",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_033.jpg",
+    "gender": "Women"
+  },
+  "2cdd8bf8c7922281fea88fbff89dc950": {
+    "name": "Metallic Gold Strappy Flat Sandals",
+    "category": "flats",
+    "slot": "shoes",
+    "filename": "item_034.jpg",
+    "gender": "Women"
+  },
+  "c54e998eed5e7cbf10f2580a2d25495e": {
+    "name": "Ivory Leather Square-Toe Ballet Flats",
+    "category": "flats",
+    "slot": "shoes",
+    "filename": "item_035.jpg",
+    "gender": "Women"
+  },
+  "ba54ae0929b5cb503bec491561f272ab": {
+    "name": "Burgundy Patent Leather Slingback Kitten Heels",
+    "category": "heels",
+    "slot": "shoes",
+    "filename": "item_036.jpg",
+    "gender": "Women"
+  },
+  "470cd2b200880a54638be1b9da893c5b": {
+    "name": "White & Pastel Pink Chunky Platform Sneakers",
+    "category": "sports_shoes",
+    "slot": "shoes",
+    "filename": "item_037.jpg",
+    "gender": "Women"
+  },
+  "5678c1805a9494df1c87db997d958f21": {
+    "name": "Tan Woven Leather Mule Slides",
+    "category": "sandals",
+    "slot": "shoes",
+    "filename": "item_038.jpg",
+    "gender": "Women"
+  },
+  "3e65016814d7a302213dea0045f3a8af": {
+    "name": "Black Suede Sock Ankle Boots",
+    "category": "formal_shoes",
+    "slot": "shoes",
+    "filename": "item_039.jpg",
+    "gender": "Women"
+  },
+  "369f14941bbe577cd1bd443c4d38185f": {
+    "name": "Sky Blue Canvas Platform Espadrille Wedges",
+    "category": "sandals",
+    "slot": "shoes",
+    "filename": "item_040.jpg",
+    "gender": "Women"
+  },
+  "5112720f6b100e975781ee63c2373415": {
+    "name": "Black Quilted Leather Crossbody Bag with Gold Chain",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_041.jpg",
+    "gender": "Women"
+  },
+  "a0f7291b430c48f9f9cbdfaafffafa51": {
+    "name": "Royal Blue & Gold Printed Silk Scarf",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_042.jpg",
+    "gender": "Women"
+  },
+  "9e556889fe42b1a83524417b0aae8f5f": {
+    "name": "Rose Gold Minimalist Hoop Earrings",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_043.jpg",
+    "gender": "Women"
+  },
+  "66d23876ba798aeeed223bed5f7b393d": {
+    "name": "Pearl-Embellished Velvet Headband",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_044.jpg",
+    "gender": "Women"
+  },
+  "14f9028a0be4cb12cd43351c6ce557e1": {
+    "name": "Cognac Structured Leather Tote Bag",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_045.jpg",
+    "gender": "Women"
+  },
+  "e90bcccefb486b5e62894b2de796eb2e": {
+    "name": "Champagne Gold Mesh Strap Watch",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_046.jpg",
+    "gender": "Women"
+  },
+  "b01cbcb646ed7d124f120e93de322484": {
+    "name": "Cream Oversized Cat-Eye Sunglasses",
+    "category": "sunglasses",
+    "slot": "accessory",
+    "filename": "item_047.jpg",
+    "gender": "Women"
+  },
+  "af5df60bdc97e6935a2286dd5de6a4db": {
+    "name": "Tan Leather Skinny Waist Belt",
+    "category": "belt",
+    "slot": "accessory",
+    "filename": "item_048.jpg",
+    "gender": "Women"
+  },
+  "e5bae5089e6bc4ad57a883657624d993": {
+    "name": "Blush Cashmere Pashmina Shawl",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_049.jpg",
+    "gender": "Women"
+  },
+  "777baf2fb2c9c65bed6c041e02d5a50b": {
+    "name": "Natural Straw Wide-Brim Sun Hat",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_050.jpg",
+    "gender": "Women"
+  },
+  "23b73af4b33025aa14a6a2342062a115": {
+    "name": "Emerald Green Velvet Evening Clutch",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_051.jpg",
+    "gender": "Women"
+  },
+  "22c0a6e77e11ea6faa31f5766ebca5c0": {
+    "name": "Freshwater Pearl & Sterling Silver Drop Earrings",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_052.jpg",
+    "gender": "Women"
+  },
+  "6f97c74f58aebdaa8fcb6990c11ee37b": {
+    "name": "Terracotta Woven Raffia Crossbody Bag",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_053.jpg",
+    "gender": "Women"
+  },
+  "0ee17d567f74d9471df4715011bdcc8e": {
+    "name": "Burgundy Leather Driving Gloves",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_054.jpg",
+    "gender": "Women"
+  },
+  "2a725f6b5c84cb9522e220389e33c561": {
+    "name": "Tortoiseshell Acetate Claw Hair Clip",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_055.jpg",
+    "gender": "Women"
+  },
+  "6e597ca2b5d2555fe442b45651074bac": {
+    "name": "Mustard Yellow Merino Wool Beret",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_056.jpg",
+    "gender": "Women"
+  },
+  "6e8b3d297ed70b703e7840b803fd1bb4": {
+    "name": "Layered 18k Gold-Plated Herringbone & Coin Necklace",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_057.jpg",
+    "gender": "Women"
+  },
+  "47a4a619d85cf8e08504ecbb03f6f9d2": {
+    "name": "Plum Cashmere Fingerless Knit Gloves",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_058.jpg",
+    "gender": "Women"
+  },
+  "2157761eeb5ba49da4e261c7661a47f3": {
+    "name": "Silver Filigree Jhumka Earrings",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_059.jpg",
+    "gender": "Women"
+  },
+  "b354433f59121dfc6db94c01e16e607d": {
+    "name": "Olive Green Nylon Belt Bag",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_060.jpg",
+    "gender": "Women"
+  },
+  "137023ee352faf24856b52d6b4b2004a": {
+    "name": "Champagne Satin Scrunchie Set",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_061.jpg",
+    "gender": "Women"
+  },
+  "2a30dc8f1738a7238b72356e8a729937": {
+    "name": "Navy Blue Silk-Wool Oversized Blanket Scarf",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_062.jpg",
+    "gender": "Women"
+  },
+  "b742e42d2549c606b3ffb290db8af0bb": {
+    "name": "Ruby Red Enamel & Gold Bangle Bracelet",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_063.jpg",
+    "gender": "Women"
+  },
+  "bc9cc4585cb4fc5094849bf581384a4e": {
+    "name": "Ivory Lace & Pearl Bridal Fascinator",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_064.jpg",
+    "gender": "Women"
+  },
+  "d1785892ae2ea075df507052fdd4017f": {
+    "name": "Charcoal Grey Felt Fedora Hat",
+    "category": "cap_hat",
+    "slot": "accessory",
+    "filename": "item_065.jpg",
+    "gender": "Women"
+  },
+  "c110078204e9db298f30899481194a48": {
+    "name": "Metallic Silver Leather Cardholder Wallet",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_066.jpg",
+    "gender": "Women"
+  },
+  "b01dbdea33cb4632dff8d9101bc2ed6a": {
+    "name": "Turquoise Beaded Anklet",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_067.jpg",
+    "gender": "Women"
+  },
+  "2c90716200430e2952af39dca7d13ac1": {
+    "name": "Gold-Tone Sunburst Lapel Brooch",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_068.jpg",
+    "gender": "Women"
+  },
+  "f63e493f55ab975f373c5197091b2aac": {
+    "name": "Blush Pink Satin Sleep Mask",
+    "category": "bag",
+    "slot": "accessory",
+    "filename": "item_069.jpg",
+    "gender": "Women"
+  },
+  "4dc136e1b266fb17c8cbcbcc8212b757": {
+    "name": "Black Leather Wide Corset Cinch Belt",
+    "category": "belt",
+    "slot": "accessory",
+    "filename": "item_070.jpg",
+    "gender": "Women"
+  },
+  "6877a6d748c79d146e4fb5cdaf97b9a5": {
+    "name": "Burgundy Corduroy Tailored Blazer",
+    "category": "blazer",
+    "slot": "outerwear",
+    "filename": "item_051.jpg",
+    "gender": "Men"
+  },
+  "25a9f91727f2a93b8202cf9a2a07a477": {
+    "name": "Olive Drab Ripstop Cargo Pants",
+    "category": "pants",
+    "slot": "bottom",
+    "filename": "item_052.jpg",
+    "gender": "Men"
+  },
+  "ea28c69640ec870c8700c0b0e3c72b10": {
+    "name": "Lavender Linen Long-Sleeve Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_053.jpg",
+    "gender": "Men"
+  },
+  "400358f65e274f6cbdedd9eca41207fe": {
+    "name": "Charcoal Grey Wool-Blend Peacoat",
+    "category": "coat",
+    "slot": "outerwear",
+    "filename": "item_054.jpg",
+    "gender": "Men"
+  },
+  "0b366738fb5cce2c1a6f4bc089ec443a": {
+    "name": "Mustard Yellow Supima Cotton Polo",
+    "category": "polo",
+    "slot": "top",
+    "filename": "item_055.jpg",
+    "gender": "Men"
+  },
+  "df95780d96b626a993294405f3c622cb": {
+    "name": "Dark Wash Selvedge Denim Trucker Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_056.jpg",
+    "gender": "Men"
+  },
+  "483e7df12038f269317bbc75911970bb": {
+    "name": "Cream Cable-Knit Fisherman Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_057.jpg",
+    "gender": "Men"
+  },
+  "799f6ec5b6c1e65b40856ec6fb5ab22f": {
+    "name": "Forest Green Fleece Quarter-Zip Pullover",
+    "category": "sweatshirt",
+    "slot": "top",
+    "filename": "item_058.jpg",
+    "gender": "Men"
+  },
+  "44998e0086275840ff3c7f90f733003d": {
+    "name": "Rust Orange Linen-Cotton Camp Collar Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_059.jpg",
+    "gender": "Men"
+  },
+  "5ea4954ae7720a97030089af81826d81": {
+    "name": "Navy Blue Pinstripe Wool Suit Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_060.jpg",
+    "gender": "Men"
+  },
+  "8abca1a8ecdae59d5ee5d42fcbf46356": {
+    "name": "Light Grey French Terry Sweatshorts",
+    "category": "shorts",
+    "slot": "bottom",
+    "filename": "item_061.jpg",
+    "gender": "Men"
+  },
+  "a2da2e9f3340a11cc70d26e0c59eb05c": {
+    "name": "Teal Merino Wool V-Neck Cardigan",
+    "category": "cardigan",
+    "slot": "top",
+    "filename": "item_062.jpg",
+    "gender": "Men"
+  },
+  "c96d10bc259a1c3783857a745413bff6": {
+    "name": "Sand Beige Cotton-Linen Nehru Jacket",
+    "category": "vest",
+    "slot": "outerwear",
+    "filename": "item_063.jpg",
+    "gender": "Men"
+  },
+  "3dc409f79ac11b87500bc5be7fb2ae8f": {
+    "name": "Black Waxed Cotton Field Parka",
+    "category": "coat",
+    "slot": "outerwear",
+    "filename": "item_064.jpg",
+    "gender": "Men"
+  },
+  "a63264624f112284be507b173dfd7e12": {
+    "name": "Sky Blue Seersucker Button-Down Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_065.jpg",
+    "gender": "Men"
+  },
+  "c5933c409e5fa8eb625e140677af8dfd": {
+    "name": "Espresso Brown Ribbed Turtleneck Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_066.jpg",
+    "gender": "Men"
+  },
+  "575b4984bcc097aff78ec9a7277385c2": {
+    "name": "Sage Green Pleated Wide-Leg Chinos",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_067.jpg",
+    "gender": "Men"
+  },
+  "fd00a03bb739d29231df133a47dcc75e": {
+    "name": "Ivory Silk-Cotton Bandhgala Suit Jacket",
+    "category": "blazer",
+    "slot": "outerwear",
+    "filename": "item_068.jpg",
+    "gender": "Men"
+  },
+  "664e5fadb50049e7bc6375d1e4a788d6": {
+    "name": "Maroon Waffle-Knit Long-Sleeve Tee",
+    "category": "t_shirt",
+    "slot": "top",
+    "filename": "item_069.jpg",
+    "gender": "Men"
+  },
+  "21c3760a82a87f3db8cd2624fa4bea58": {
+    "name": "Slate Blue Nylon Windbreaker Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_070.jpg",
+    "gender": "Men"
+  },
+  "389bd7d7f550b4550c564b54a6e5d922": {
+    "name": "Camel Suede Overshirt",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_071.jpg",
+    "gender": "Men"
+  },
+  "33b677f4edd5ce38feebb714d7cd7399": {
+    "name": "Off-White Striped Linen Shorts",
+    "category": "shorts",
+    "slot": "bottom",
+    "filename": "item_072.jpg",
+    "gender": "Men"
+  },
+  "7eb5d6197606f3e8e77534900e4da023": {
+    "name": "Cobalt Blue Merino Wool Mock-Neck Top",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_073.jpg",
+    "gender": "Men"
+  },
+  "e387c44e74c1fe7e0e1b817050996c93": {
+    "name": "Heather Charcoal Wool Flannel Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_074.jpg",
+    "gender": "Men"
+  },
+  "3f2be395e3b987d8e6b74ac0221b01a8": {
+    "name": "Terracotta Garment-Dyed Pocket T-Shirt",
+    "category": "t_shirt",
+    "slot": "top",
+    "filename": "item_075.jpg",
+    "gender": "Men"
+  },
+  "366eac7d44067f4bf4d8eed1fa8a3702": {
+    "name": "Deep Indigo Denim Western Snap Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_076.jpg",
+    "gender": "Men"
+  },
+  "489b4601a83a55d0ef6e3dcd266ed621": {
+    "name": "Emerald Green Velvet Shawl-Collar Blazer",
+    "category": "blazer",
+    "slot": "outerwear",
+    "filename": "item_077.jpg",
+    "gender": "Men"
+  },
+  "9f88813ef8af0df50e529efc93eb5496": {
+    "name": "Oatmeal Linen-Blend Double-Breasted Suit",
+    "category": "suit",
+    "slot": "full_body",
+    "filename": "item_078.jpg",
+    "gender": "Men"
+  },
+  "2fd2886ed53656ac9425bcbca7f55aff": {
+    "name": "Ash Grey Quilted Down Vest",
+    "category": "vest",
+    "slot": "outerwear",
+    "filename": "item_079.jpg",
+    "gender": "Men"
+  },
+  "d259d6f57b2dad0363dc1f34bd2c8017": {
+    "name": "Dusty Pink Oxford Short-Sleeve Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_080.jpg",
+    "gender": "Men"
+  },
+  "f7e0c8ccc3608438292033e5054e0770": {
+    "name": "Jet Black Tech-Fleece Tapered Joggers",
+    "category": "joggers",
+    "slot": "bottom",
+    "filename": "item_081.jpg",
+    "gender": "Men"
+  },
+  "b1e1ccc4095df4cd8ed42384b8ece004": {
+    "name": "Khaki Gabardine Mac Raincoat",
+    "category": "coat",
+    "slot": "outerwear",
+    "filename": "item_082.jpg",
+    "gender": "Men"
+  },
+  "a11540e54c155482d4afe0d22726c273": {
+    "name": "Saffron Yellow Silk Brocade Ethnic Jacket",
+    "category": "vest",
+    "slot": "outerwear",
+    "filename": "item_113.jpg",
+    "gender": "Women"
+  },
+  "30027cbaf3ddce24af3a390804b5170c": {
+    "name": "Navy & White Breton-Striped Long-Sleeve Tee",
+    "category": "t_shirt",
+    "slot": "top",
+    "filename": "item_084.jpg",
+    "gender": "Men"
+  },
+  "9d435e5c1dd2b962bf9178216aa7c1c1": {
+    "name": "Plum Merino Wool Half-Zip Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_085.jpg",
+    "gender": "Men"
+  },
+  "3404464d017ec199b84fbdae1bec097e": {
+    "name": "Stone Wash Relaxed Carpenter Jeans",
+    "category": "jeans",
+    "slot": "bottom",
+    "filename": "item_086.jpg",
+    "gender": "Men"
+  },
+  "47f6fc24bffa2a3c7381f1282003487d": {
+    "name": "Mint Green Piqué Rugby Shirt",
+    "category": "polo",
+    "slot": "top",
+    "filename": "item_087.jpg",
+    "gender": "Men"
+  },
+  "f58715218359afbe92e605df975f7066": {
+    "name": "Taupe Linen-Silk Blended Dress Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_088.jpg",
+    "gender": "Men"
+  },
+  "d664fb4ddb5fe088378f0737b54fa3db": {
+    "name": "Burnt Sienna Corduroy Straight-Leg Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_089.jpg",
+    "gender": "Men"
+  },
+  "6fea177291d693bef0b979e552d43e95": {
+    "name": "Midnight Black Merino Wool Polo Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_090.jpg",
+    "gender": "Men"
+  },
+  "76b66e75a632806c7381d0b1f9967649": {
+    "name": "Ice Blue Chambray Mandarin-Collar Kurta",
+    "category": "kurta",
+    "slot": "top",
+    "filename": "item_091.jpg",
+    "gender": "Men"
+  },
+  "c744cbef0ceffcd0ea7890c18bfca4fe": {
+    "name": "Olive Green Shearling-Collar Flight Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_092.jpg",
+    "gender": "Men"
+  },
+  "bd2ac920fa0d9b947b3d1973df296326": {
+    "name": "Warm Beige Checked Wool Overshirt",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_093.jpg",
+    "gender": "Men"
+  },
+  "16bfe1e555a06176b18458a593d970de": {
+    "name": "Crimson Red Performance Golf Polo",
+    "category": "polo",
+    "slot": "top",
+    "filename": "item_094.jpg",
+    "gender": "Men"
+  },
+  "b561b968c5891ab60470b862f28eca66": {
+    "name": "Dove Grey Tailored Drawstring Dress Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_095.jpg",
+    "gender": "Men"
+  },
+  "8d32014a31b6a2417b70e2f7ec5ac8e8": {
+    "name": "Dark Brown Leather Harrington Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_096.jpg",
+    "gender": "Men"
+  },
+  "2ba932478c3cdc368fda024c018042df": {
+    "name": "Periwinkle Linen-Cotton Henley Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_097.jpg",
+    "gender": "Men"
+  },
+  "612b6aad88a7cb40fb17f8554f61e803": {
+    "name": "Charcoal Herringbone Wool Overcoat",
+    "category": "coat",
+    "slot": "outerwear",
+    "filename": "item_098.jpg",
+    "gender": "Men"
+  },
+  "e06368970c9b13a796a6084aabdde880": {
+    "name": "Ochre Yellow Terry Toweling Resort Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_099.jpg",
+    "gender": "Men"
+  },
+  "f7b0f35afcea5c8fcb282c9f129c3ae4": {
+    "name": "White Textured Dobby Cotton Dress Shirt",
+    "category": "shirt",
+    "slot": "top",
+    "filename": "item_100.jpg",
+    "gender": "Men"
+  },
+  "0960c20ab9176a1064b97029ea2c578f": {
+    "name": "Burgundy Velvet Wrap Blouse",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_071.jpg",
+    "gender": "Women"
+  },
+  "00cba2166f7a3f5dceb46e70f68a8fb2": {
+    "name": "Sage Green Linen Wide-Leg Jumpsuit",
+    "category": "jumpsuit",
+    "slot": "full_body",
+    "filename": "item_072.jpg",
+    "gender": "Women"
+  },
+  "e590343e02b0082122d3220cd78dd3d2": {
+    "name": "Mustard Yellow Ribbed Knit Midi Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_073.jpg",
+    "gender": "Women"
+  },
+  "1e6d4dea65c65419bd81ca73088890f3": {
+    "name": "Charcoal Grey Double-Breasted Wool Blazer",
+    "category": "blazer",
+    "slot": "outerwear",
+    "filename": "item_074.jpg",
+    "gender": "Women"
+  },
+  "f8e82f247bf36a27214c682d6d99fcfa": {
+    "name": "Blush Pink Pleated Chiffon Maxi Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_075.jpg",
+    "gender": "Women"
+  },
+  "89b0c75f83930c4b417e1a223ce77e30": {
+    "name": "Indigo Raw Denim A-Line Midi Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_076.jpg",
+    "gender": "Women"
+  },
+  "3151ac083387949e2f0aae49ad4eacca": {
+    "name": "Ivory Lace High-Neck Victorian Blouse",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_077.jpg",
+    "gender": "Women"
+  },
+  "0577bf75e706b362d9637ffd50b0a437": {
+    "name": "Olive Green Satin Cargo Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_078.jpg",
+    "gender": "Women"
+  },
+  "a04b2bb710315f90b27f9fbcf1cfde33": {
+    "name": "Cobalt Blue Cashmere Crewneck Cardigan",
+    "category": "cardigan",
+    "slot": "top",
+    "filename": "item_079.jpg",
+    "gender": "Women"
+  },
+  "fd2aedaf846e77dfe6a16e2ce53692f3": {
+    "name": "Terracotta Cotton Poplin Tiered Midi Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_080.jpg",
+    "gender": "Women"
+  },
+  "0c7f3b159518026eee90ccc23a4d21f0": {
+    "name": "Jet Black Faux-Leather Cropped Biker Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_081.jpg",
+    "gender": "Women"
+  },
+  "97a439dd8ae43197c619c0c74aa2ff61": {
+    "name": "Lavender Silk Camisole Top",
+    "category": "top",
+    "slot": "top",
+    "filename": "item_082.jpg",
+    "gender": "Women"
+  },
+  "c2942b27c4377b4f3d74b3bda1f7796d": {
+    "name": "Camel Wool-Blend Belted Trench Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_083.jpg",
+    "gender": "Women"
+  },
+  "5077c34b6dab882e778b4ecd47d044ee": {
+    "name": "Sky Blue Striped Cotton Shirtdress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_084.jpg",
+    "gender": "Women"
+  },
+  "8b2b201e595788347136084d1de00432": {
+    "name": "Plum Chanderi Silk Straight Kurta Set",
+    "category": "kurta",
+    "slot": "full_body",
+    "filename": "item_085.jpg",
+    "gender": "Women"
+  },
+  "c2250397ebbe70b7b953dec959a8bac6": {
+    "name": "Cream Cable-Knit Oversized Turtleneck",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_086.jpg",
+    "gender": "Women"
+  },
+  "6bdf5a604522988fbd9c2a0c2f043a4a": {
+    "name": "Emerald Green Sequined Cocktail Mini Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_087.jpg",
+    "gender": "Women"
+  },
+  "e02a16e9b7b09aeb632427a525237a4e": {
+    "name": "Sand Beige Tailored High-Waisted Shorts",
+    "category": "shorts",
+    "slot": "bottom",
+    "filename": "item_088.jpg",
+    "gender": "Women"
+  },
+  "24e606222535841ee7eb8ad73b8ce004": {
+    "name": "Dusty Rose Satin Wrap Midi Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_089.jpg",
+    "gender": "Women"
+  },
+  "09eca9ad96f29bbbd9dcc1d50c09d8c9": {
+    "name": "Navy Blue Wool-Crepe Tailored Blazer Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_090.jpg",
+    "gender": "Women"
+  },
+  "5ba28a2e15d04e791479ee8fce0ae205": {
+    "name": "Mint Green Organza Embroidered Dupatta & Suit",
+    "category": "kurta",
+    "slot": "full_body",
+    "filename": "item_091.jpg",
+    "gender": "Women"
+  },
+  "9a4421d5213543ca8b113c01bce3ff86": {
+    "name": "Rust Orange Suede Fringe Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_092.jpg",
+    "gender": "Women"
+  },
+  "3d282cca65955d2a9ade90fc754f66ba": {
+    "name": "Off-White Ribbed Halter-Neck Bodysuit",
+    "category": "bodysuit",
+    "slot": "top",
+    "filename": "item_093.jpg",
+    "gender": "Women"
+  },
+  "d241e152942e2e6ac2a7e385975fd626": {
+    "name": "Slate Blue Linen Culotte Jumpsuit",
+    "category": "jumpsuit",
+    "slot": "full_body",
+    "filename": "item_094.jpg",
+    "gender": "Women"
+  },
+  "94556092043d39df3ad4c64dba470242": {
+    "name": "Crimson Red Merino Wool Turtleneck Bodysuit",
+    "category": "bodysuit",
+    "slot": "top",
+    "filename": "item_095.jpg",
+    "gender": "Women"
+  },
+  "e07e12dd3f83d81b799235795b57416d": {
+    "name": "Butter Yellow Satin Bias-Cut Maxi Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_096.jpg",
+    "gender": "Women"
+  },
+  "fe7a22b9145d8f646724ac981d9ebb52": {
+    "name": "Heather Grey Fleece Zip-Up Cropped Hoodie",
+    "category": "hoodie",
+    "slot": "outerwear",
+    "filename": "item_097.jpg",
+    "gender": "Women"
+  },
+  "35891d3d5f884b8de089d21bd21d2713": {
+    "name": "Espresso Brown Corduroy High-Rise Flare Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_098.jpg",
+    "gender": "Women"
+  },
+  "571498487a8c4ace264a536c367cc047": {
+    "name": "Periwinkle Chiffon Smocked Peasant Blouse",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_099.jpg",
+    "gender": "Women"
+  },
+  "9f4e819bd03f5bd07b22583de23a614c": {
+    "name": "Peach Georgette Ruffled Saree",
+    "category": "saree",
+    "slot": "full_body",
+    "filename": "item_100.jpg",
+    "gender": "Women"
+  },
+  "7faa83606b9c7aab586eda4929cbdedc": {
+    "name": "Forest Green Quilted Barn Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_101.jpg",
+    "gender": "Women"
+  },
+  "89109ae969fbb9512bb748a877d38220": {
+    "name": "Champagne Satin Tailored Tuxedo Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_102.jpg",
+    "gender": "Women"
+  },
+  "1ccb26ce9c6f4a888b76326eb7d2e022": {
+    "name": "Coral Pink Linen Tie-Front Crop Top",
+    "category": "top",
+    "slot": "top",
+    "filename": "item_103.jpg",
+    "gender": "Women"
+  },
+  "2f4359d53959fd0a9b7c7562dac00e82": {
+    "name": "Midnight Blue Velvet Palazzo Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_104.jpg",
+    "gender": "Women"
+  },
+  "c7bf82599e6a379ec6ba28c2070c1643": {
+    "name": "Oatmeal Bouclé Knit Cropped Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_105.jpg",
+    "gender": "Women"
+  },
+  "d68c8bec24ba46b0e4646c82afcdd713": {
+    "name": "Turquoise Bandhani Printed Silk Lehenga Set",
+    "category": "lehenga",
+    "slot": "full_body",
+    "filename": "item_106.jpg",
+    "gender": "Women"
+  },
+  "c58735e01da6c6d25806995f2634b5be": {
+    "name": "Taupe Ponte Knit Bootcut Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_107.jpg",
+    "gender": "Women"
+  },
+  "392f3983368ccdf976f16d2126b52254": {
+    "name": "Magenta Cotton Ikat Handloom Dress",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_108.jpg",
+    "gender": "Women"
+  },
+  "59950dfdd6ef8cbe5e4f0b58066dda5a": {
+    "name": "Light-Wash Distressed Denim Overalls",
+    "category": "overalls",
+    "slot": "full_body",
+    "filename": "item_109.jpg",
+    "gender": "Women"
+  },
+  "5ede5c8c30dd7b171a710d4937a6b416": {
+    "name": "Maroon Velvet Asymmetric One-Shoulder Top",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_110.jpg",
+    "gender": "Women"
+  },
+  "950485a93725bdeb210c7a8026fdafc5": {
+    "name": "Ice Blue Cashmere Relaxed V-Neck Sweater",
+    "category": "sweater",
+    "slot": "top",
+    "filename": "item_111.jpg",
+    "gender": "Women"
+  },
+  "645b3fda6cbf5da9bea04f195a349302": {
+    "name": "Warm Beige Suede Pencil Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_112.jpg",
+    "gender": "Women"
+  },
+  "dc4a1c4948d699a266b0707ccff55a8b": {
+    "name": "Dove Grey Wool-Blend Wide-Leg Trousers",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_114.jpg",
+    "gender": "Women"
+  },
+  "bfae35c05c04e0eeb619f8c396d0fbf0": {
+    "name": "Lilac Eyelet-Embroidered Cotton Blouse",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_115.jpg",
+    "gender": "Women"
+  },
+  "aa332c9914fc1deb66c8bf834d483335": {
+    "name": "Dark Brown Faux-Shearling Aviator Jacket",
+    "category": "jacket",
+    "slot": "outerwear",
+    "filename": "item_116.jpg",
+    "gender": "Women"
+  },
+  "ff67f232c057bbe83787aeda8365d878": {
+    "name": "Seafoam Green Chiffon Pleated Halter Gown",
+    "category": "dress",
+    "slot": "full_body",
+    "filename": "item_117.jpg",
+    "gender": "Women"
+  },
+  "1dee4533cb771321938b797e8ca954cb": {
+    "name": "White Crisp Cotton Poplin Wrap Shirt",
+    "category": "blouse",
+    "slot": "top",
+    "filename": "item_118.jpg",
+    "gender": "Women"
+  },
+  "7828e1d9d871c98f83ba0cd5db1fb2b1": {
+    "name": "Ochre Yellow Linen Drawstring Tapered Pants",
+    "category": "trousers",
+    "slot": "bottom",
+    "filename": "item_119.jpg",
+    "gender": "Women"
+  },
+  "af7a3c1c5c592c2b68017ccbbaaf8d35": {
+    "name": "Black & White Houndstooth Wool Mini Skirt",
+    "category": "skirt",
+    "slot": "bottom",
+    "filename": "item_120.jpg",
+    "gender": "Women"
+  }
+}

@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--bg-app);
+  --color-foreground: var(--text-primary);
+  --color-muted-foreground: var(--text-muted);
+  --color-card: var(--bg-card);
+  --color-card-foreground: var(--text-primary);
+  --color-border: var(--border-color);
+  --color-ring: var(--accent-color);
+}
+
+/* Fitfolio - "Limestone Atelier" (Light, Burgundy Accent) */
+:root,
+html[data-theme="light"] {
+  --bg-app: #F3F0EA;
+  --bg-sidebar: #F8F6F1;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F7F5F0;
+  --border-color: #E3DED4;
+
+  --text-primary: #1B1B1B;
+  --text-secondary: #55524C;
+  --text-muted: #9A958B;
+
+  --accent-color: #9E2A47;
+  --accent-hover: #86223C;
+  --accent-text: #FFFFFF;
+  --warning-color: #B45309;
+
+  --chip-active-bg: #1B1B1B;
+  --chip-active-text: #FFFFFF;
+
+  --card-shadow: 0 4px 18px rgba(40, 32, 20, 0.08);
+  --card-shadow-hover: 0 6px 22px rgba(40, 32, 20, 0.14);
+  --dialog-shadow: 0 10px 32px rgba(40, 32, 20, 0.2);
+
+  /* Light Slot Badges: deep solid pills with white text */
+  --badge-text: #FFFFFF;
+  --badge-top: #1E3A6E;
+  --badge-bottom: #1F4D36;
+  --badge-full-body: #5B21B6;
+  --badge-outerwear: #5B1F3A;
+  --badge-shoes: #B4561B;
+  --badge-accessory: #8A6A12;
+}
+
+/* Fitfolio - "Espresso Noir" (Dark, Warm Tan Accent) */
+html[data-theme="dark"] {
+  --bg-app: #15110E;
+  --bg-sidebar: #1A1612;
+  --bg-card: #241E19;
+  --bg-card-hover: #2E2721;
+  --border-color: #3A322A;
+
+  --text-primary: #F3ECE1;
+  --text-secondary: #B5A998;
+  --text-muted: #7C7162;
+
+  --accent-color: #CBA57E;
+  --accent-hover: #D9B890;
+  --accent-text: #1A1410;
+  --warning-color: #E8A24A;
+
+  --chip-active-bg: #F3ECE1;
+  --chip-active-text: #1A1410;
+
+  --card-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --card-shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.6);
+  --dialog-shadow: 0 10px 32px rgba(0, 0, 0, 0.55);
+
+  /* Dark Slot Badges: solid pastel pills with dark text */
+  --badge-text: #1A1410;
+  --badge-top: #9DB4E8;
+  --badge-bottom: #8DBF9A;
+  --badge-full-body: #C4B5FD;
+  --badge-outerwear: #B8A2D6;
+  --badge-shoes: #E9A04C;
+  --badge-accessory: #E3C268;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  font-family: "Segoe UI", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.garment-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.garment-card:hover {
+  background-color: var(--bg-card-hover);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.dialog-surface {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--dialog-shadow);
+}
+
+.btn-primary {
+  background-color: var(--accent-color);
+  color: var(--accent-text);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: background-color 150ms ease, opacity 150ms ease;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+.btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: background-color 150ms ease, opacity 150ms ease;
+}
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--bg-card-hover);
+}
+.btn-ghost:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.chip {
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 9999px;
+  font-size: 12px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.chip:hover {
+  background-color: var(--bg-card-hover);
+}
+.chip.active {
+  background-color: var(--chip-active-bg);
+  color: var(--chip-active-text);
+  border-color: var(--chip-active-bg);
+}
+
+.slot-badge {
+  border-radius: 9999px;
+  padding: 2px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--badge-text);
+}
+.slot-badge-top { background-color: var(--badge-top); }
+.slot-badge-bottom { background-color: var(--badge-bottom); }
+.slot-badge-full_body, .slot-badge-full-body { background-color: var(--badge-full-body); }
+.slot-badge-outerwear { background-color: var(--badge-outerwear); }
+.slot-badge-shoes { background-color: var(--badge-shoes); }
+.slot-badge-accessory { background-color: var(--badge-accessory); }
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+}
