@@ -66,7 +66,7 @@ export async function POST(request: NextRequest) {
       .from("outfits")
       .insert({
         user_id: user.id,
-        compatibility_score: generated.compatibility_score,
+        compatibility_score: generated.score ?? generated.compatibility_score ?? 0,
         reasons: generated.reasons ?? [],
       })
       .select("*")

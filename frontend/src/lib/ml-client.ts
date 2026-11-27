@@ -95,8 +95,9 @@ export interface MLRandomOutfitItem {
 export interface MLRandomOutfitResponse {
   outfits: {
     item_ids: number[];
-    slots: Record<string, number>;
-    compatibility_score: number;
+    slots?: Record<string, number>;
+    score?: number;
+    compatibility_score?: number;
     reasons: string[];
   }[];
 }
